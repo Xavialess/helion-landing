@@ -44,7 +44,7 @@
     const data = new FormData(event.currentTarget);
     const subject = `Proyecto Helion: ${data.get('service')}`;
     const body = `Hola, equipo Helion.\n\nSoy ${data.get('name')}.\nCorreo: ${data.get('email')}\nMe interesa: ${data.get('service')}\n\n${data.get('message')}\n`;
-    window.location.href = `mailto:hola@helion.ec?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    document.querySelector('#form-status').textContent = 'Correo preparado. Envíalo desde tu aplicación de correo. Si no se abrió, escríbenos directamente a hola@helion.ec.';
+    window.location.href = `mailto:info@helion.ec?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    document.querySelector('#form-status').textContent = 'Correo preparado. Envíalo desde tu aplicación de correo. Si no se abrió, escríbenos directamente a info@helion.ec.';
   });
 })();

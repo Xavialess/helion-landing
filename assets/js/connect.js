@@ -56,7 +56,7 @@
     event.preventDefault();
     const data = new FormData(event.currentTarget);
     const body = `Hola, Helion.\n\nSoy ${data.get('name')}.\nMi correo: ${data.get('email')}\nMi reto: ${data.get('challenge')}\n\n${data.get('message')}\n`;
-    window.location.href = `mailto:hola@helion.ec?subject=${encodeURIComponent(`Un reto para Helion: ${data.get('challenge')}`)}&body=${encodeURIComponent(body)}`;
-    document.getElementById('form-status').textContent = 'Mensaje preparado. Envíalo desde tu aplicación de correo. Si no se abrió, puedes escribirnos a hola@helion.ec.';
+    window.location.href = `mailto:info@helion.ec?subject=${encodeURIComponent(`Un reto para Helion: ${data.get('challenge')}`)}&body=${encodeURIComponent(body)}`;
+    document.getElementById('form-status').textContent = 'Mensaje preparado. Envíalo desde tu aplicación de correo. Si no se abrió, puedes escribirnos a info@helion.ec.';
   });
 })();

@@ -731,6 +731,13 @@ h1 {
   border-top:1px solid var(--line);
   padding-top:25px;
   margin-top:45px}
+.footer-legal {
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px 18px}
+.footer-legal a:hover {
+  text-decoration:underline;
+  text-underline-offset:4px}
 .detail-hero {
   padding-top:65px;
   text-align:center}

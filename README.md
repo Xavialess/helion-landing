@@ -23,7 +23,7 @@ The previous concept is saved on `codex/helion-editorial-studio` at `e84044c`. I
 
 ## Contact
 
-The form validates inputs and prepares an email to `hola@helion.ec`. The visitor sends the message from their own mail application. No backend delivery is claimed. A direct email link is also available.
+The form validates inputs and prepares an email to `info@helion.ec`. The visitor sends the message from their own mail application. No backend delivery is claimed. A direct email link is also available.
 
 ## Verification
 
