@@ -29,7 +29,7 @@
         revealObserver.unobserve(entry.target);
       });
     }, { threshold: 0.08 });
-    document.querySelectorAll('.positioning, .section-intro, .capability, .connected-band, .process-grid article, .faq-grid, .contact, .detail-grid article, .detail-principle').forEach(element => revealObserver.observe(element));
+    document.querySelectorAll('.positioning, .section-intro, .capability, .connected-band, .process-grid article, .about-grid, .faq-grid, .contact, .detail-grid article, .detail-principle').forEach(element => revealObserver.observe(element));
     observers.push(revealObserver);
 
     const preview = document.querySelector('.product-preview');

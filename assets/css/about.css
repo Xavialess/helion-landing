@@ -1,0 +1,21 @@
+/* About us: founder profile. Extends connect.css. */
+.about-grid{display:grid;grid-template-columns:1fr 1.45fr;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.about-identity{display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:38px 32px;background:var(--ash)}
+.about-monogram{display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--ink);color:var(--paper);font-size:22px;letter-spacing:.02em}
+.about-identity h3{font-size:36px;letter-spacing:-.04em;margin-bottom:12px}
+.about-role{font-size:15px}
+.about-bio{padding:38px 40px;display:flex;flex-direction:column;justify-content:center;gap:20px}
+.about-bio>p{font-size:18px;max-width:600px}
+.about-bio .about-mission{border-top:1px solid var(--line);padding-top:24px;font-size:25px;line-height:1.35;letter-spacing:-.025em}
+@media(max-width:1000px){
+.about-identity{padding:30px 24px}
+.about-identity h3{font-size:30px}
+.about-bio{padding:30px 28px}
+.about-bio>p{font-size:16px}
+.about-bio .about-mission{font-size:21px}
+}
+@media(max-width:700px){
+.about-grid{grid-template-columns:1fr}
+.about-identity{gap:28px}
+.about-bio{padding:28px 24px}
+}

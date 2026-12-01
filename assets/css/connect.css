@@ -2522,3 +2522,8 @@ h1 {
 .notification-card h4,.response-card h4{
   font-size:21px}
 }
+
+/* Narrow tablets: drop header decorations so five nav links and the contact button fit. */
+@media(min-width:701px) and (max-width:820px){
+.site-header .header-contact>span,.site-header .elius-nav>span{display:none}
+}
